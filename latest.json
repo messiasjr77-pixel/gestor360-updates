@@ -1,9 +1,14 @@
 {
-    "version": "1.1.251",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.251/gestor360-1.1.251.zip",
-    "checksum": "ac50c6c641c018bd46140750afa01960da2cd77d1f167fbf6313d3f9a8bcffad",
-    "notes": "Mobile: busca com codigos de barras principais e alternativos. PDV: valida preco de custo para clientes autorizados. Comprovante de recebimento de mercadorias: impressao em bobina de 80 mm na Daruma pelo navegador, com 1 ou 2 vias e opcao A4 preservada.",
+    "version": "1.1.252",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.252/gestor360-1.1.252.zip",
+    "checksum": "dbb30521425443ab4eb709b877d8430957a91c1e7b8ed43e90d3d887ef6d20a6",
+    "notes": "PDV: verificacao de hora no login, correcao opcional do relogio do Windows e registro com hora verificada; fiado rapido e F2 para recebimento de crediario. Mobile: consulta de crediario com itens das compras. Painel COREX administrativo da Raynel com dados reais. Oraculo de precificacao com faixa de meses. Reserva financeira com navegacao mensal. Consulta de clientes, ajustes em Contas a Pagar e cabecalho fixo em Produtos Vendidos. NFC-e: tratamento de falhas HTTP 5xx na emissao.",
     "history": [
+        {
+            "version": "1.1.252",
+            "notes": "PDV: verificacao de hora no login, correcao opcional do relogio do Windows e registro com hora verificada; fiado rapido e F2 para recebimento de crediario. Mobile: consulta de crediario com itens das compras. Painel COREX administrativo da Raynel com dados reais. Oraculo de precificacao com faixa de meses. Reserva financeira com navegacao mensal. Consulta de clientes, ajustes em Contas a Pagar e cabecalho fixo em Produtos Vendidos. NFC-e: tratamento de falhas HTTP 5xx na emissao.",
+            "date": "2026-12-03 23:23:42"
+        },
         {
             "version": "1.1.251",
             "notes": "Mobile: busca com codigos de barras principais e alternativos. PDV: valida preco de custo para clientes autorizados. Comprovante de recebimento de mercadorias: impressao em bobina de 80 mm na Daruma pelo navegador, com 1 ou 2 vias e opcao A4 preservada.",
@@ -398,12 +403,7 @@
             "version": "1.1.173",
             "notes": "Crediario com juros por atraso: configuracao global (prazo + juros % a.m.) em Contas a Receber; cobranca automatica no recebimento (Contas a Receber e PDV). Juros nao pago e incorporado ao saldo (nao some) e continua aparecendo no bloco 'Juros por atraso'; perdao de juros exige senha de admin + motivo. Tela de Recebimento de Crediario no PDV: 3 blocos (Saldo devedor / Juros / Total), um unico campo 'Valor recebido' com troco automatico, mostra quanto o cliente ficara devendo, e modal sem barra de rolagem. Menu: 'Saneamento de Cadastro' virou 'Pendencias do Sistema' (em Administracao) com novas pendencias (clientes sem limite, saidas em 'Outros'). Sidebar mais compacta com destaque no item ativo. Removido 'Exportar p/ YAMPA'.",
             "date": "2026-09-13 09:49:06"
-        },
-        {
-            "version": "1.1.172",
-            "notes": "App mobile: aba 'Vendas do dia' (total, nº vendas, ticket, formas de pagamento); Conciliacao: confianca da sugestao (diferenca explicita, atraso, aviso de ambiguidade); DRE: pró-labore como subconta de Despesas com pessoal (linha propria, sem dupla contagem)",
-            "date": "2026-09-11 15:47:37"
         }
     ],
-    "date": "2026-11-27 15:19:15"
+    "date": "2026-12-03 23:23:42"
 }
