@@ -1,9 +1,14 @@
 {
-    "version": "1.1.258",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.258/gestor360-1.1.258.zip",
-    "checksum": "b30041bc0e19fca1602e9b40902be5251d3658016a0a5568d128cc816655aae1",
-    "notes": "App mobile: PDV adaptado para celular, Contas a pagar por empresa e correção do painel Dispositivo para preservar o pareamento durante a reconexão.",
+    "version": "1.1.259",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.259/gestor360-1.1.259.zip",
+    "checksum": "03cb62f02bdb058e89ad93d62de3332196fcbe2ce8e2d2c4ccd3ffd8efc08893",
+    "notes": "",
     "history": [
+        {
+            "version": "1.1.259",
+            "notes": "",
+            "date": "2026-12-11 01:04:07"
+        },
         {
             "version": "1.1.258",
             "notes": "App mobile: PDV adaptado para celular, Contas a pagar por empresa e correção do painel Dispositivo para preservar o pareamento durante a reconexão.",
@@ -398,12 +403,7 @@
             "version": "1.1.180",
             "notes": "Conciliacao Bancaria: busca por VALOR no campo de busca; correcao do popup Periodo (nao corta mais atras do menu); cadastrar fornecedor direto na busca; classificacao APRENDIDA por favorecido (o sistema lembra como voce classificou e sugere na proxima) + tela de regras aprendidas; lancar VARIOS movimentos como 1 conta (ex.: CEASA); RATEAR um movimento em varias categorias (ex.: fatura de cartao). Plano de contas: seletor em arvore nao abre tudo ao clicar num grupo, conta-mae destacada, sem 'A definir' em contas neutras (Investimentos deixou de contar como variavel); criar subconta no proprio seletor (botao +). Janela flutuante: botao minimizar; Shift+atalho abre a tela em janela flutuante (ex.: Ctrl+Shift+T).",
             "date": "2026-09-20 16:53:58"
-        },
-        {
-            "version": "1.1.179",
-            "notes": "PDV: produto com codigo de barras iniciado em 0 (EAN-13 de importado) dava 'produto nao cadastrado' ao bipar - o leitor manda 12 digitos e o cadastro tem 13; agora as duas formas sao reconhecidas (155 produtos afetados). Busca de produto com desempate fixo: mesmo codigo traz sempre o mesmo produto. NOVO: no cadastro do produto, opcao 'Nao controlar estoque deste produto' - para carne comprada em quarto de boi e vendida em cortes, granel e fracionados, onde o saldo nunca fecha; o item vende e fatura normal mas o sistema para de manter saldo. Pendencias do Sistema: novas abas 'Estoque impossivel' (codigo de barras digitado na quantidade, estoque absurdo ou negativo) e 'Sem venda +90d' (capital parado na prateleira, com o total imobilizado); as abas agora mostram tambem o codigo EAN alem do codigo da loja.",
-            "date": "2026-09-19 12:04:04"
         }
     ],
-    "date": "2026-12-10 21:30:28"
+    "date": "2026-12-11 01:04:07"
 }
