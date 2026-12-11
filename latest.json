@@ -1,9 +1,14 @@
 {
-    "version": "1.1.257",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.257/gestor360-1.1.257.zip",
-    "checksum": "c7f4e39c6c3141f888b6f4cc0c355bbb5985be09f1f56c2363857fa8b872037c",
-    "notes": "Produtos: histórico dos dois custos anteriores com data. Entrada de NF-e: preserva preço e margem no rascunho e evita repetir itens excluídos ao reabrir a nota.",
+    "version": "1.1.258",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.258/gestor360-1.1.258.zip",
+    "checksum": "b30041bc0e19fca1602e9b40902be5251d3658016a0a5568d128cc816655aae1",
+    "notes": "App mobile: PDV adaptado para celular, Contas a pagar por empresa e correção do painel Dispositivo para preservar o pareamento durante a reconexão.",
     "history": [
+        {
+            "version": "1.1.258",
+            "notes": "App mobile: PDV adaptado para celular, Contas a pagar por empresa e correção do painel Dispositivo para preservar o pareamento durante a reconexão.",
+            "date": "2026-12-10 21:30:28"
+        },
         {
             "version": "1.1.257",
             "notes": "Produtos: histórico dos dois custos anteriores com data. Entrada de NF-e: preserva preço e margem no rascunho e evita repetir itens excluídos ao reabrir a nota.",
@@ -398,12 +403,7 @@
             "version": "1.1.179",
             "notes": "PDV: produto com codigo de barras iniciado em 0 (EAN-13 de importado) dava 'produto nao cadastrado' ao bipar - o leitor manda 12 digitos e o cadastro tem 13; agora as duas formas sao reconhecidas (155 produtos afetados). Busca de produto com desempate fixo: mesmo codigo traz sempre o mesmo produto. NOVO: no cadastro do produto, opcao 'Nao controlar estoque deste produto' - para carne comprada em quarto de boi e vendida em cortes, granel e fracionados, onde o saldo nunca fecha; o item vende e fatura normal mas o sistema para de manter saldo. Pendencias do Sistema: novas abas 'Estoque impossivel' (codigo de barras digitado na quantidade, estoque absurdo ou negativo) e 'Sem venda +90d' (capital parado na prateleira, com o total imobilizado); as abas agora mostram tambem o codigo EAN alem do codigo da loja.",
             "date": "2026-09-19 12:04:04"
-        },
-        {
-            "version": "1.1.178",
-            "notes": "PDV novo opcional: ative em F1 > Experimentar PDV novo e volte ao PDV atual a qualquer momento no registro de itens. Mantem o modo atual como padrao. Novo fechamento com pagamentos combinados, desconto, recebido em dinheiro e troco separados. Resumo de estoque e controles existentes preservados. Validacao de pagamentos e protecao contra confirmacao duplicada.",
-            "date": "2026-09-17 20:35:17"
         }
     ],
-    "date": "2026-12-08 18:02:48"
+    "date": "2026-12-10 21:30:28"
 }
