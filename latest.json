@@ -1,14 +1,9 @@
 {
-    "version": "1.1.261",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.261/gestor360-1.1.261.zip",
-    "checksum": "28e65c7336331da88c2e6391b4f0bc14dd76a934683a2b36eeec1ed28dca4be8",
-    "notes": "A configuracao inicial agora acontece dentro do Gestor360. O aplicativo verifica e aplica atualizacoes antes de liberar a sincronizacao em instalacoes novas e permite continuar no modo local se a verificacao falhar.",
+    "version": "1.1.260",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.260/gestor360-1.1.260.zip",
+    "checksum": "f337662666288c4471f6bb0e6f26a9221a515cd62b611f8337baec316652459a",
+    "notes": "Tema claro revisado em Produtos, Fluxo de Caixa e Contas a Pagar. Atalhos F1 e F7, exportacao de saidas para OFX e Excel, e ajustes no exportador Yampa.",
     "history": [
-        {
-            "version": "1.1.261",
-            "notes": "A configuracao inicial agora acontece dentro do Gestor360. O aplicativo verifica e aplica atualizacoes antes de liberar a sincronizacao em instalacoes novas e permite continuar no modo local se a verificacao falhar.",
-            "date": "2026-12-13 17:38:27"
-        },
         {
             "version": "1.1.260",
             "notes": "Tema claro revisado em Produtos, Fluxo de Caixa e Contas a Pagar. Atalhos F1 e F7, exportacao de saidas para OFX e Excel, e ajustes no exportador Yampa.",
@@ -403,7 +398,12 @@
             "version": "1.1.182",
             "notes": "NFC-e compacta configuravel (Admin > Impressora > Layout da NFC-e): linhas juntas, espaco apos o QR e papel antes do corte ajustaveis. Etiqueta de preco: codigo maior (igual ao nome). Conciliacao Bancaria: cor propria no menu, banco de origem de cada movimento/arquivo, aviso quando a conta ja foi paga. Plano de contas: + do grupo cria conta nova. Correcao: vinculo da conciliacao/caixa apontava para id errado apos gravar.",
             "date": "2026-09-27 11:28:36"
+        },
+        {
+            "version": "1.1.181",
+            "notes": "Giro de Produtos (Movimento): nova tela com vendas por mes, dias de estoque, situacao do giro e quanto comprar para 30 dias. Campo Venda 30 dias agora le das vendas reais - ficou exato e voltou a funcionar para carne e itens sem controle de estoque. Carga da Balanca (Estoque): gera o arquivo que o MGV5 importa e envia para a balanca, sem digitar item por item. PLU da balanca: sugere numero livre, avisa quando ja esta em uso e limita a 4 digitos. Cadastro aceita embalagem fracionada (0,5). Orcamento de Fornecedores (Financeiro).",
+            "date": "2026-09-24 13:56:59"
         }
     ],
-    "date": "2026-12-13 17:38:27"
+    "date": "2026-12-12 21:39:43"
 }
