@@ -1,9 +1,14 @@
 {
-    "version": "1.1.262",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.262/gestor360-1.1.262.zip",
-    "checksum": "4d246cc225d37fc4f3bf2d6c698fb1a3fa9c384b166443759ffb37bc306821a4",
-    "notes": "Instalacao mais rapida: a configuracao final e concluida no primeiro acesso (verifica a versao, atualiza e libera a sincronizacao). Correcao de instalacoes com sincronizacao que nao finalizavam.",
+    "version": "1.1.263",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.263/gestor360-1.1.263.zip",
+    "checksum": "0835b634cf6939020485b31ef7bfff3f6985ed965b2e8653801051485ab4844c",
+    "notes": "Instalacao: terminal recem-instalado permite concluir a configuracao inicial e a primeira sincronizacao sem travar no acesso.",
     "history": [
+        {
+            "version": "1.1.263",
+            "notes": "Instalacao: terminal recem-instalado permite concluir a configuracao inicial e a primeira sincronizacao sem travar no acesso.",
+            "date": "2026-12-14 12:34:48"
+        },
         {
             "version": "1.1.262",
             "notes": "Instalacao mais rapida: a configuracao final e concluida no primeiro acesso (verifica a versao, atualiza e libera a sincronizacao). Correcao de instalacoes com sincronizacao que nao finalizavam.",
@@ -398,12 +403,7 @@
             "version": "1.1.184",
             "notes": "Cartao de credito: importacao da fatura (XLSX Bradesco) com parcelas futuras, duplicados e proxima fatura. PDV: correcao das apresentacoes de produtos (pacote/unidade, preco e estoque) e tema do fechamento no PDV novo. Conciliacao: 'Vincular outro' mostra tambem titulos ja pagos. Contas a Pagar: filtro de fornecedor busca por qualquer parte do nome. Sync: bootstrap reduz o lote quando o terminal parceiro falha.",
             "date": "2026-09-29 16:26:47"
-        },
-        {
-            "version": "1.1.183",
-            "notes": "PDV mais rapido no registro por bipe (lookup exato indexado, sem a busca por nome pesando); tema claro melhorado (icones do menu visiveis, menos branco, tela Contas a Pagar clara); Contas a Pagar/Conciliacao/Orcamento no topo do menu Financeiro; nome COREX AUTOMACAO.",
-            "date": "2026-09-27 21:01:33"
         }
     ],
-    "date": "2026-12-14 11:48:25"
+    "date": "2026-12-14 12:34:48"
 }
