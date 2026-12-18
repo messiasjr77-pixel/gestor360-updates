@@ -1,9 +1,14 @@
 {
-    "version": "1.1.263",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.263/gestor360-1.1.263.zip",
-    "checksum": "0835b634cf6939020485b31ef7bfff3f6985ed965b2e8653801051485ab4844c",
-    "notes": "Instalacao: terminal recem-instalado permite concluir a configuracao inicial e a primeira sincronizacao sem travar no acesso.",
+    "version": "1.1.264",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.264/gestor360-1.1.264.zip",
+    "checksum": "67c7bf3b225e6780621e3ea325b4b93e74d0bc40fe0e87062de2282b78506e57",
+    "notes": "App mobile de estoque: detalhe do produto agora mostra Custo anterior e 2º custo anterior (valor + data), igual ao cadastro no desktop. Inclui finalização do serviço de WhatsApp independente.",
     "history": [
+        {
+            "version": "1.1.264",
+            "notes": "App mobile de estoque: detalhe do produto agora mostra Custo anterior e 2º custo anterior (valor + data), igual ao cadastro no desktop. Inclui finalização do serviço de WhatsApp independente.",
+            "date": "2026-12-17 21:23:31"
+        },
         {
             "version": "1.1.263",
             "notes": "Instalacao: terminal recem-instalado permite concluir a configuracao inicial e a primeira sincronizacao sem travar no acesso.",
@@ -398,12 +403,7 @@
             "version": "1.1.185",
             "notes": "Novo tipo de acesso SUPERVISOR. Categoria obrigatoria nas Saidas. Caixa: Saidas e Fechamento em abas com trava de dia fechado. Orcamento de Fornecedores soma saidas em dinheiro. Busca de categoria nas Saidas. Cartao: importar fatura com plano de contas e correcoes. Fatura de cartao nao e mais cortada entre paginas. Cancelamento por senha de supervisor ou administrador.",
             "date": "2026-09-30 21:43:30"
-        },
-        {
-            "version": "1.1.184",
-            "notes": "Cartao de credito: importacao da fatura (XLSX Bradesco) com parcelas futuras, duplicados e proxima fatura. PDV: correcao das apresentacoes de produtos (pacote/unidade, preco e estoque) e tema do fechamento no PDV novo. Conciliacao: 'Vincular outro' mostra tambem titulos ja pagos. Contas a Pagar: filtro de fornecedor busca por qualquer parte do nome. Sync: bootstrap reduz o lote quando o terminal parceiro falha.",
-            "date": "2026-09-29 16:26:47"
         }
     ],
-    "date": "2026-12-14 12:34:48"
+    "date": "2026-12-17 21:23:31"
 }
