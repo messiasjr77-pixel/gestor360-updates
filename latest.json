@@ -1,9 +1,14 @@
 {
-    "version": "1.1.264",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.264/gestor360-1.1.264.zip",
-    "checksum": "67c7bf3b225e6780621e3ea325b4b93e74d0bc40fe0e87062de2282b78506e57",
-    "notes": "App mobile de estoque: detalhe do produto agora mostra Custo anterior e 2º custo anterior (valor + data), igual ao cadastro no desktop. Inclui finalização do serviço de WhatsApp independente.",
+    "version": "1.1.265",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.265/gestor360-1.1.265.zip",
+    "checksum": "a351ab094a656fab788d1bf2b7116dd50878840256adb441f32dd2381b5927bc",
+    "notes": "Avisos por WhatsApp: agora da para escolher na tela o horario de cada aviso (orcamento, contas, vendas, perdas e diario de trabalho). Novo Diario de trabalho: registre o que fez no dia e o sistema envia no horario programado. Resumo diario de Perdas e Prejuizos. Em Vendas do dia, mostra tambem o total vendido entre 20:00 e 21:10. Mais estabilidade no envio por WhatsApp (sessao preservada ao reiniciar e leitura do QR).",
     "history": [
+        {
+            "version": "1.1.265",
+            "notes": "Avisos por WhatsApp: agora da para escolher na tela o horario de cada aviso (orcamento, contas, vendas, perdas e diario de trabalho). Novo Diario de trabalho: registre o que fez no dia e o sistema envia no horario programado. Resumo diario de Perdas e Prejuizos. Em Vendas do dia, mostra tambem o total vendido entre 20:00 e 21:10. Mais estabilidade no envio por WhatsApp (sessao preservada ao reiniciar e leitura do QR).",
+            "date": "2026-12-19 00:31:57"
+        },
         {
             "version": "1.1.264",
             "notes": "App mobile de estoque: detalhe do produto agora mostra Custo anterior e 2º custo anterior (valor + data), igual ao cadastro no desktop. Inclui finalização do serviço de WhatsApp independente.",
@@ -398,12 +403,7 @@
             "version": "1.1.186",
             "notes": "Melhorias de segurança e estabilidade; nova tela de Integrações em Administração; ajustes internos.",
             "date": "2026-10-01 02:10:02"
-        },
-        {
-            "version": "1.1.185",
-            "notes": "Novo tipo de acesso SUPERVISOR. Categoria obrigatoria nas Saidas. Caixa: Saidas e Fechamento em abas com trava de dia fechado. Orcamento de Fornecedores soma saidas em dinheiro. Busca de categoria nas Saidas. Cartao: importar fatura com plano de contas e correcoes. Fatura de cartao nao e mais cortada entre paginas. Cancelamento por senha de supervisor ou administrador.",
-            "date": "2026-09-30 21:43:30"
         }
     ],
-    "date": "2026-12-17 21:23:31"
+    "date": "2026-12-19 00:31:57"
 }
