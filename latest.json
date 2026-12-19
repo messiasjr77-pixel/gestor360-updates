@@ -1,9 +1,14 @@
 {
-    "version": "1.1.266",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.266/gestor360-1.1.266.zip",
-    "checksum": "21766a9af17417089f923d4a7309e078666b79fd01e65d956c8b7bf0bac359f3",
-    "notes": "PDV com busca ampliada, sete resultados, destaque de nome, preco e codigos, estoque visivel apenas para administradores e painel vazio ate a selecao. Entrada de NF-e com destaque do produto, avanco para o proximo pendente e contador de conferencia. Identificacao de debito automatico em fornecedores e contas a pagar. Correcao no envio de avisos por WhatsApp com destinatarios extras.",
+    "version": "1.1.267",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.267/gestor360-1.1.267.zip",
+    "checksum": "89a359fc32953e07d2b949e2f2e42f790bb09b1fd32058b41944c1122b5beac1",
+    "notes": "Nova tela Notas a cadastrar, na area de Entrada: lista automaticamente as notas fiscais de entrada capturadas da SEFAZ e permite lancar cada uma com um clique, reaproveitando o XML da nota. Ao finalizar a entrada, a nota sai da lista sozinha.",
     "history": [
+        {
+            "version": "1.1.267",
+            "notes": "Nova tela Notas a cadastrar, na area de Entrada: lista automaticamente as notas fiscais de entrada capturadas da SEFAZ e permite lancar cada uma com um clique, reaproveitando o XML da nota. Ao finalizar a entrada, a nota sai da lista sozinha.",
+            "date": "2026-12-19 18:38:15"
+        },
         {
             "version": "1.1.266",
             "notes": "PDV com busca ampliada, sete resultados, destaque de nome, preco e codigos, estoque visivel apenas para administradores e painel vazio ate a selecao. Entrada de NF-e com destaque do produto, avanco para o proximo pendente e contador de conferencia. Identificacao de debito automatico em fornecedores e contas a pagar. Correcao no envio de avisos por WhatsApp com destinatarios extras.",
@@ -398,12 +403,7 @@
             "version": "1.1.188",
             "notes": "Contas a Pagar: pagamento parcial de fatura de cartao — informe quanto foi debitado e o saldo (mais juros do rotativo) vai automaticamente para a fatura do mes seguinte, mantendo as categorias.",
             "date": "2026-10-01 12:03:30"
-        },
-        {
-            "version": "1.1.187",
-            "notes": "Correcao obrigatoria para o tipo de acesso SUPERVISOR: migra automaticamente o banco de usuarios para aceitar o perfil supervisor. Atualize todos os terminais antes de trocar os usuarios.",
-            "date": "2026-10-01 02:38:18"
         }
     ],
-    "date": "2026-12-19 08:35:09"
+    "date": "2026-12-19 18:38:15"
 }
