@@ -1,9 +1,14 @@
 {
-    "version": "1.1.265",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.265/gestor360-1.1.265.zip",
-    "checksum": "a351ab094a656fab788d1bf2b7116dd50878840256adb441f32dd2381b5927bc",
-    "notes": "Avisos por WhatsApp: agora da para escolher na tela o horario de cada aviso (orcamento, contas, vendas, perdas e diario de trabalho). Novo Diario de trabalho: registre o que fez no dia e o sistema envia no horario programado. Resumo diario de Perdas e Prejuizos. Em Vendas do dia, mostra tambem o total vendido entre 20:00 e 21:10. Mais estabilidade no envio por WhatsApp (sessao preservada ao reiniciar e leitura do QR).",
+    "version": "1.1.266",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.266/gestor360-1.1.266.zip",
+    "checksum": "21766a9af17417089f923d4a7309e078666b79fd01e65d956c8b7bf0bac359f3",
+    "notes": "PDV com busca ampliada, sete resultados, destaque de nome, preco e codigos, estoque visivel apenas para administradores e painel vazio ate a selecao. Entrada de NF-e com destaque do produto, avanco para o proximo pendente e contador de conferencia. Identificacao de debito automatico em fornecedores e contas a pagar. Correcao no envio de avisos por WhatsApp com destinatarios extras.",
     "history": [
+        {
+            "version": "1.1.266",
+            "notes": "PDV com busca ampliada, sete resultados, destaque de nome, preco e codigos, estoque visivel apenas para administradores e painel vazio ate a selecao. Entrada de NF-e com destaque do produto, avanco para o proximo pendente e contador de conferencia. Identificacao de debito automatico em fornecedores e contas a pagar. Correcao no envio de avisos por WhatsApp com destinatarios extras.",
+            "date": "2026-12-19 08:35:09"
+        },
         {
             "version": "1.1.265",
             "notes": "Avisos por WhatsApp: agora da para escolher na tela o horario de cada aviso (orcamento, contas, vendas, perdas e diario de trabalho). Novo Diario de trabalho: registre o que fez no dia e o sistema envia no horario programado. Resumo diario de Perdas e Prejuizos. Em Vendas do dia, mostra tambem o total vendido entre 20:00 e 21:10. Mais estabilidade no envio por WhatsApp (sessao preservada ao reiniciar e leitura do QR).",
@@ -398,12 +403,7 @@
             "version": "1.1.187",
             "notes": "Correcao obrigatoria para o tipo de acesso SUPERVISOR: migra automaticamente o banco de usuarios para aceitar o perfil supervisor. Atualize todos os terminais antes de trocar os usuarios.",
             "date": "2026-10-01 02:38:18"
-        },
-        {
-            "version": "1.1.186",
-            "notes": "Melhorias de segurança e estabilidade; nova tela de Integrações em Administração; ajustes internos.",
-            "date": "2026-10-01 02:10:02"
         }
     ],
-    "date": "2026-12-19 00:31:57"
+    "date": "2026-12-19 08:35:09"
 }
