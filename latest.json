@@ -1,9 +1,14 @@
 {
-    "version": "1.1.268",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.268/gestor360-1.1.268.zip",
-    "checksum": "ac1696b507903541527b9cfe1e3d774c2215c9a0467e32668251e7ae77ead901",
-    "notes": "Tela Notas a cadastrar: o atalho no menu (Estoque, Entrada) agora aparece sempre, para localizar a lista com facilidade. Lista as notas fiscais de entrada capturadas da SEFAZ e permite lancar cada uma com um clique.",
+    "version": "1.1.269",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.269/gestor360-1.1.269.zip",
+    "checksum": "11366ac411da22287e4ca7dabd640384b0f8ad08097b6b606bd97cfe2d59d9ca",
+    "notes": "Conciliação bancária: a sugestão de baixa ficou mais clara — mostra fornecedor, plano de contas, vencimento, valor e o nível de confiança, e explica a diferença de valor (juros ou desconto) e o atraso; prioriza o vencimento exato, não sugere títulos já conciliados, confere o favorecido antes de sugerir, separa transferências próprias e reservas do Mercado Pago na importação do extrato, permite registrar aporte à reserva direto pela tela e avança com Enter/Shift+Enter ao criar o pagamento; a tabela se adapta a telas estreitas. Diário de trabalho: cada linha vira uma tarefa com marcação de concluída, envio às 10:00 e opção de excluir dias anteriores. Contas a Pagar: recorrências mensais passam a renovar também a cada ano. Histórico de Entradas: busca por produto dentro das notas. Painel: aviso quando o envio automático por WhatsApp precisa de atenção, com mais estabilidade do serviço. Correções de tema claro em várias telas (entrada de NF-e, conferência de mercadorias, histórico e entrada manual, telas administrativas) e no PDV. Melhorias de sincronização.",
     "history": [
+        {
+            "version": "1.1.269",
+            "notes": "Conciliação bancária: a sugestão de baixa ficou mais clara — mostra fornecedor, plano de contas, vencimento, valor e o nível de confiança, e explica a diferença de valor (juros ou desconto) e o atraso; prioriza o vencimento exato, não sugere títulos já conciliados, confere o favorecido antes de sugerir, separa transferências próprias e reservas do Mercado Pago na importação do extrato, permite registrar aporte à reserva direto pela tela e avança com Enter/Shift+Enter ao criar o pagamento; a tabela se adapta a telas estreitas. Diário de trabalho: cada linha vira uma tarefa com marcação de concluída, envio às 10:00 e opção de excluir dias anteriores. Contas a Pagar: recorrências mensais passam a renovar também a cada ano. Histórico de Entradas: busca por produto dentro das notas. Painel: aviso quando o envio automático por WhatsApp precisa de atenção, com mais estabilidade do serviço. Correções de tema claro em várias telas (entrada de NF-e, conferência de mercadorias, histórico e entrada manual, telas administrativas) e no PDV. Melhorias de sincronização.",
+            "date": "2026-12-21 21:43:02"
+        },
         {
             "version": "1.1.268",
             "notes": "Tela Notas a cadastrar: o atalho no menu (Estoque, Entrada) agora aparece sempre, para localizar a lista com facilidade. Lista as notas fiscais de entrada capturadas da SEFAZ e permite lancar cada uma com um clique.",
@@ -398,12 +403,7 @@
             "version": "1.1.190",
             "notes": "Novidades da versao 1.1.190\n\nContas a Pagar\n- Agrupar pagamentos manualmente (ex.: folha, adiantamento), formando blocos proprios mesmo com datas diferentes.\n- Adicionar novos lancamentos a um grupo ja existente.\n- A selecao para agrupar agora se mantem ao mudar de pagina.\n- Trocar entre Dia, Mes e Periodo preserva o plano de contas, o fornecedor e a busca.\n- Barra de pesquisa no seletor de fornecedor ao criar uma nova conta.\n\nOrcamento de Fornecedores\n- O valor comprometido passa a incluir as compras de fatura de cartao ainda em aberto.\n- Opcao para compensar estouros entre categorias (botao que liga e desliga).\n\nPequenas correcoes e melhorias de estabilidade.",
             "date": "2026-10-01 17:16:36"
-        },
-        {
-            "version": "1.1.189",
-            "notes": "Contas a Pagar: ao filtrar por uma subconta do plano de contas, as saidas lancadas no Caixa agora respeitam a subconta (antes vinham todas as subcontas da categoria).",
-            "date": "2026-10-01 12:25:56"
         }
     ],
-    "date": "2026-12-19 19:13:17"
+    "date": "2026-12-21 21:43:02"
 }
