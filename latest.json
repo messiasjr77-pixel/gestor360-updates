@@ -1,9 +1,14 @@
 {
-    "version": "1.1.269",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.269/gestor360-1.1.269.zip",
-    "checksum": "11366ac411da22287e4ca7dabd640384b0f8ad08097b6b606bd97cfe2d59d9ca",
-    "notes": "Conciliação bancária: a sugestão de baixa ficou mais clara — mostra fornecedor, plano de contas, vencimento, valor e o nível de confiança, e explica a diferença de valor (juros ou desconto) e o atraso; prioriza o vencimento exato, não sugere títulos já conciliados, confere o favorecido antes de sugerir, separa transferências próprias e reservas do Mercado Pago na importação do extrato, permite registrar aporte à reserva direto pela tela e avança com Enter/Shift+Enter ao criar o pagamento; a tabela se adapta a telas estreitas. Diário de trabalho: cada linha vira uma tarefa com marcação de concluída, envio às 10:00 e opção de excluir dias anteriores. Contas a Pagar: recorrências mensais passam a renovar também a cada ano. Histórico de Entradas: busca por produto dentro das notas. Painel: aviso quando o envio automático por WhatsApp precisa de atenção, com mais estabilidade do serviço. Correções de tema claro em várias telas (entrada de NF-e, conferência de mercadorias, histórico e entrada manual, telas administrativas) e no PDV. Melhorias de sincronização.",
+    "version": "1.1.270",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.270/gestor360-1.1.270.zip",
+    "checksum": "a620bfcc91bf91123f0619a4df7fb8192e5ada15180a105b87ba6e4e022b8c59",
+    "notes": "PDV: logo da Ferragem Rodrigues no painel vazio com ajuste ao tema claro e escuro e atalhos mais legíveis. Financeiro: melhor contraste em Pagar conta e revisão dos movimentos a ignorar antes da importação do extrato bancário.",
     "history": [
+        {
+            "version": "1.1.270",
+            "notes": "PDV: logo da Ferragem Rodrigues no painel vazio com ajuste ao tema claro e escuro e atalhos mais legíveis. Financeiro: melhor contraste em Pagar conta e revisão dos movimentos a ignorar antes da importação do extrato bancário.",
+            "date": "2026-12-21 22:51:20"
+        },
         {
             "version": "1.1.269",
             "notes": "Conciliação bancária: a sugestão de baixa ficou mais clara — mostra fornecedor, plano de contas, vencimento, valor e o nível de confiança, e explica a diferença de valor (juros ou desconto) e o atraso; prioriza o vencimento exato, não sugere títulos já conciliados, confere o favorecido antes de sugerir, separa transferências próprias e reservas do Mercado Pago na importação do extrato, permite registrar aporte à reserva direto pela tela e avança com Enter/Shift+Enter ao criar o pagamento; a tabela se adapta a telas estreitas. Diário de trabalho: cada linha vira uma tarefa com marcação de concluída, envio às 10:00 e opção de excluir dias anteriores. Contas a Pagar: recorrências mensais passam a renovar também a cada ano. Histórico de Entradas: busca por produto dentro das notas. Painel: aviso quando o envio automático por WhatsApp precisa de atenção, com mais estabilidade do serviço. Correções de tema claro em várias telas (entrada de NF-e, conferência de mercadorias, histórico e entrada manual, telas administrativas) e no PDV. Melhorias de sincronização.",
@@ -398,12 +403,7 @@
             "version": "1.1.191",
             "notes": "Contas a Pagar: pesquisa de fornecedor na Nova Conta com lista de resultados; agrupar pagamentos (folha, adiantamento, salario individual) com selecao entre paginas e adicionar a grupo existente; filtros preservados ao trocar mes/dia/periodo. Fluxo de Caixa: cartoes mais simples com 'ver detalhes', clareza das dividas de meses anteriores e correcao do Saldo projetado, que descontava duas vezes as contas pendentes. Orcamento: compras de cartao em fatura aberta contam como comprometido e compensacao de estouros entre categorias. Caixa: reserva automatica no fechamento e saldo inicial; ajustes no Cofrinho.",
             "date": "2026-10-02 21:11:31"
-        },
-        {
-            "version": "1.1.190",
-            "notes": "Novidades da versao 1.1.190\n\nContas a Pagar\n- Agrupar pagamentos manualmente (ex.: folha, adiantamento), formando blocos proprios mesmo com datas diferentes.\n- Adicionar novos lancamentos a um grupo ja existente.\n- A selecao para agrupar agora se mantem ao mudar de pagina.\n- Trocar entre Dia, Mes e Periodo preserva o plano de contas, o fornecedor e a busca.\n- Barra de pesquisa no seletor de fornecedor ao criar uma nova conta.\n\nOrcamento de Fornecedores\n- O valor comprometido passa a incluir as compras de fatura de cartao ainda em aberto.\n- Opcao para compensar estouros entre categorias (botao que liga e desliga).\n\nPequenas correcoes e melhorias de estabilidade.",
-            "date": "2026-10-01 17:16:36"
         }
     ],
-    "date": "2026-12-21 21:43:02"
+    "date": "2026-12-21 22:51:20"
 }
