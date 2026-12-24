@@ -1,9 +1,14 @@
 {
-    "version": "1.1.270",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.270/gestor360-1.1.270.zip",
-    "checksum": "a620bfcc91bf91123f0619a4df7fb8192e5ada15180a105b87ba6e4e022b8c59",
-    "notes": "PDV: logo da Ferragem Rodrigues no painel vazio com ajuste ao tema claro e escuro e atalhos mais legíveis. Financeiro: melhor contraste em Pagar conta e revisão dos movimentos a ignorar antes da importação do extrato bancário.",
+    "version": "1.1.271",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.271/gestor360-1.1.271.zip",
+    "checksum": "a9382ecce8104e65bf15a1a90d2e1a800b50448ded8039889f2960f47613cc59",
+    "notes": "Planejamento Mensal: nova area no Financeiro que consolida o faturamento medio, os compromissos, as faturas de cartao e premissas editaveis, com resumo pronto para enviar por WhatsApp. Entrada de NF-e: destaque do item em conflito e controle de faltas e recebimentos parciais da nota; o historico de entradas passa a mostrar o responsavel pelo cadastro. Contas a Pagar: destaca os boletos que voltaram para refazer. Painel: opcao de ocultar os valores (botao de olho por indicador e um geral), preservando as posicoes. PDV: melhorias no foco e no historico da consulta de preco. Diario de trabalho: abre em janela flutuante (F4) e correcao dos avisos matinais. Avisos por WhatsApp: rodape padronizado, resumo semanal de carne (segundas as 8h) incluindo o compromisso do proximo mes, e resumo de perdas apenas em dias com novos lancamentos. Varios ajustes de tema claro (entrada de mercadorias, Notas a cadastrar, vendas do dia, perdas e sincronizacao).",
     "history": [
+        {
+            "version": "1.1.271",
+            "notes": "Planejamento Mensal: nova area no Financeiro que consolida o faturamento medio, os compromissos, as faturas de cartao e premissas editaveis, com resumo pronto para enviar por WhatsApp. Entrada de NF-e: destaque do item em conflito e controle de faltas e recebimentos parciais da nota; o historico de entradas passa a mostrar o responsavel pelo cadastro. Contas a Pagar: destaca os boletos que voltaram para refazer. Painel: opcao de ocultar os valores (botao de olho por indicador e um geral), preservando as posicoes. PDV: melhorias no foco e no historico da consulta de preco. Diario de trabalho: abre em janela flutuante (F4) e correcao dos avisos matinais. Avisos por WhatsApp: rodape padronizado, resumo semanal de carne (segundas as 8h) incluindo o compromisso do proximo mes, e resumo de perdas apenas em dias com novos lancamentos. Varios ajustes de tema claro (entrada de mercadorias, Notas a cadastrar, vendas do dia, perdas e sincronizacao).",
+            "date": "2026-12-24 18:47:49"
+        },
         {
             "version": "1.1.270",
             "notes": "PDV: logo da Ferragem Rodrigues no painel vazio com ajuste ao tema claro e escuro e atalhos mais legíveis. Financeiro: melhor contraste em Pagar conta e revisão dos movimentos a ignorar antes da importação do extrato bancário.",
@@ -398,12 +403,7 @@
             "version": "1.1.192",
             "notes": "Correcoes:\n- Contas a Pagar: corrigido erro ao abrir em terminais que nao usam Cartao de Credito.\n- Orcamento de Fornecedores: as metas de cada grupo agora sincronizam entre todos os terminais.",
             "date": "2026-10-03 14:20:53"
-        },
-        {
-            "version": "1.1.191",
-            "notes": "Contas a Pagar: pesquisa de fornecedor na Nova Conta com lista de resultados; agrupar pagamentos (folha, adiantamento, salario individual) com selecao entre paginas e adicionar a grupo existente; filtros preservados ao trocar mes/dia/periodo. Fluxo de Caixa: cartoes mais simples com 'ver detalhes', clareza das dividas de meses anteriores e correcao do Saldo projetado, que descontava duas vezes as contas pendentes. Orcamento: compras de cartao em fatura aberta contam como comprometido e compensacao de estouros entre categorias. Caixa: reserva automatica no fechamento e saldo inicial; ajustes no Cofrinho.",
-            "date": "2026-10-02 21:11:31"
         }
     ],
-    "date": "2026-12-21 22:51:20"
+    "date": "2026-12-24 18:47:49"
 }
