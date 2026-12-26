@@ -1,9 +1,14 @@
 {
-    "version": "1.1.272",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.272/gestor360-1.1.272.zip",
-    "checksum": "bc7ebdfcb5072770c8e6e187b4375c966094446b593f97a4f04363110b4da0cf",
-    "notes": "Correcao na tela de Atualizacao do Sistema: quando uma atualizacao era interrompida, a tela podia ficar presa em \"ja existe uma atualizacao em andamento\" e nao abria mais. Agora ela reinicia normalmente. Entrada Manual de Mercadorias: campo do custo renomeado para \"Preco de custo atual\"; novo card \"Ultima Entrada\" no painel do produto; renomear um produto ja existente nao o marca mais como novo (nem duplica); novo botao \"Atualizar Caixas\" para enviar as mudancas aos caixas na hora.",
+    "version": "1.1.273",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.273/gestor360-1.1.273.zip",
+    "checksum": "9e975f6c267d96a18d2e47da1cc9c27098ba61ba4668c281fb51e1d307e7d94c",
+    "notes": "Busca de produtos mais esperta: agora da para achar pelo FINAL do codigo (digitar so os ultimos digitos) no PDV (consulta F2 e venda), na tela de Produtos e nas Entradas (NF-e e Manual) - e o resultado certo aparece no topo. Entrada Manual: o fornecedor passa a ser obrigatorio ao finalizar (evita entradas sem fornecedor), novo botao para aplicar o preco sem finalizar, e busca no historico de entradas. Notas a cadastrar: clicar no nome da nota mostra os produtos dela. Plano de Contas: numeracao automatica das subcontas, com correcao das que estavam sem codigo. Etiquetas: escolha da impressora e area personalizada na Argox. Melhorias na captacao automatica de NF-e. Varios ajustes de contraste no tema claro (Plano de Contas e conciliacao bancaria).",
     "history": [
+        {
+            "version": "1.1.273",
+            "notes": "Busca de produtos mais esperta: agora da para achar pelo FINAL do codigo (digitar so os ultimos digitos) no PDV (consulta F2 e venda), na tela de Produtos e nas Entradas (NF-e e Manual) - e o resultado certo aparece no topo. Entrada Manual: o fornecedor passa a ser obrigatorio ao finalizar (evita entradas sem fornecedor), novo botao para aplicar o preco sem finalizar, e busca no historico de entradas. Notas a cadastrar: clicar no nome da nota mostra os produtos dela. Plano de Contas: numeracao automatica das subcontas, com correcao das que estavam sem codigo. Etiquetas: escolha da impressora e area personalizada na Argox. Melhorias na captacao automatica de NF-e. Varios ajustes de contraste no tema claro (Plano de Contas e conciliacao bancaria).",
+            "date": "2026-12-26 22:24:22"
+        },
         {
             "version": "1.1.272",
             "notes": "Correcao na tela de Atualizacao do Sistema: quando uma atualizacao era interrompida, a tela podia ficar presa em \"ja existe uma atualizacao em andamento\" e nao abria mais. Agora ela reinicia normalmente. Entrada Manual de Mercadorias: campo do custo renomeado para \"Preco de custo atual\"; novo card \"Ultima Entrada\" no painel do produto; renomear um produto ja existente nao o marca mais como novo (nem duplica); novo botao \"Atualizar Caixas\" para enviar as mudancas aos caixas na hora.",
@@ -398,12 +403,7 @@
             "version": "1.1.194",
             "notes": "Dashboard abre na hora: a consulta de versao nova saiu do dashboard e fica so na tela Atualizacao (corrige a primeira saida do PDV lenta). Supervisor: libera o menu Fiscal (Painel de NFC-e, NFC-e Pendentes, Exportar e Importar XMLs). Conciliacao bancaria: extrato e regras agora sincronizam entre os terminais, com o botao 'Sincronizar com a rede' — atualize todos os terminais e depois use o botao uma vez na Conciliacao.",
             "date": "2026-10-03 19:49:14"
-        },
-        {
-            "version": "1.1.193",
-            "notes": "Produtos Vendidos: ranking completo com ordenacao por faturamento, lucro e quantidade; custo e margem; overlay de detalhes com lucro por unidade em reais; tabela com rolagem horizontal sem cortes e aviso de estimativa recolhido no icone de informacao. Inclui todos os commits pendentes do Claude e Codex neste repositorio.",
-            "date": "2026-10-03 15:33:29"
         }
     ],
-    "date": "2026-12-24 19:31:30"
+    "date": "2026-12-26 22:24:22"
 }
