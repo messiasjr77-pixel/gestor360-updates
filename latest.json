@@ -1,9 +1,14 @@
 {
-    "version": "1.1.273",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.273/gestor360-1.1.273.zip",
-    "checksum": "9e975f6c267d96a18d2e47da1cc9c27098ba61ba4668c281fb51e1d307e7d94c",
-    "notes": "Busca de produtos mais esperta: agora da para achar pelo FINAL do codigo (digitar so os ultimos digitos) no PDV (consulta F2 e venda), na tela de Produtos e nas Entradas (NF-e e Manual) - e o resultado certo aparece no topo. Entrada Manual: o fornecedor passa a ser obrigatorio ao finalizar (evita entradas sem fornecedor), novo botao para aplicar o preco sem finalizar, e busca no historico de entradas. Notas a cadastrar: clicar no nome da nota mostra os produtos dela. Plano de Contas: numeracao automatica das subcontas, com correcao das que estavam sem codigo. Etiquetas: escolha da impressora e area personalizada na Argox. Melhorias na captacao automatica de NF-e. Varios ajustes de contraste no tema claro (Plano de Contas e conciliacao bancaria).",
+    "version": "1.1.274",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.274/gestor360-1.1.274.zip",
+    "checksum": "ecaa7252c15af95204e9fbea7ed034c223d06c12bc3f70246b93d189dd156fcf",
+    "notes": "Cadastro de produtos: botao 'Codigo multiplo' no bloco Pacote/Fardo - cadastre varios codigos de barras (pacotes de fornecedores diferentes) no mesmo produto, todos dando baixa no estoque COMUM da unidade, sem furo. Entrada Manual: campo 'Cod. do fornecedor' agora e por fornecedor (mostra so o codigo do fornecedor da nota; se for de outro, fica livre) e novo botao 'Nova Entrada' para comecar uma entrada do zero. Cadastro aberto pelo codigo de barras agora mostra Custo anterior, Ultima entrada e Ultima venda (antes so aparecia abrindo pelo nome).",
     "history": [
+        {
+            "version": "1.1.274",
+            "notes": "Cadastro de produtos: botao 'Codigo multiplo' no bloco Pacote/Fardo - cadastre varios codigos de barras (pacotes de fornecedores diferentes) no mesmo produto, todos dando baixa no estoque COMUM da unidade, sem furo. Entrada Manual: campo 'Cod. do fornecedor' agora e por fornecedor (mostra so o codigo do fornecedor da nota; se for de outro, fica livre) e novo botao 'Nova Entrada' para comecar uma entrada do zero. Cadastro aberto pelo codigo de barras agora mostra Custo anterior, Ultima entrada e Ultima venda (antes so aparecia abrindo pelo nome).",
+            "date": "2026-12-28 10:19:12"
+        },
         {
             "version": "1.1.273",
             "notes": "Busca de produtos mais esperta: agora da para achar pelo FINAL do codigo (digitar so os ultimos digitos) no PDV (consulta F2 e venda), na tela de Produtos e nas Entradas (NF-e e Manual) - e o resultado certo aparece no topo. Entrada Manual: o fornecedor passa a ser obrigatorio ao finalizar (evita entradas sem fornecedor), novo botao para aplicar o preco sem finalizar, e busca no historico de entradas. Notas a cadastrar: clicar no nome da nota mostra os produtos dela. Plano de Contas: numeracao automatica das subcontas, com correcao das que estavam sem codigo. Etiquetas: escolha da impressora e area personalizada na Argox. Melhorias na captacao automatica de NF-e. Varios ajustes de contraste no tema claro (Plano de Contas e conciliacao bancaria).",
@@ -398,12 +403,7 @@
             "version": "1.1.195",
             "notes": "Estoque consistente entre terminais: ao DEFINIR um estoque (ajuste no PDV, cadastro de produtos, coluna estoque da entrada NF-e e entrada manual) o valor passa a valer igual em todas as maquinas; terminal recem-pareado nao nasce mais com saldo errado/negativo. Tambem: NFC-e com fallback de envio quando o SSL falha; impressao de cupom (GDI) nao corta cupom longo; Relatorio de Vendas com filtro por produto; Supervisor pode liberar a Atualizacao do terminal.",
             "date": "2026-10-04 17:50:56"
-        },
-        {
-            "version": "1.1.194",
-            "notes": "Dashboard abre na hora: a consulta de versao nova saiu do dashboard e fica so na tela Atualizacao (corrige a primeira saida do PDV lenta). Supervisor: libera o menu Fiscal (Painel de NFC-e, NFC-e Pendentes, Exportar e Importar XMLs). Conciliacao bancaria: extrato e regras agora sincronizam entre os terminais, com o botao 'Sincronizar com a rede' — atualize todos os terminais e depois use o botao uma vez na Conciliacao.",
-            "date": "2026-10-03 19:49:14"
         }
     ],
-    "date": "2026-12-26 22:24:22"
+    "date": "2026-12-28 10:19:12"
 }
