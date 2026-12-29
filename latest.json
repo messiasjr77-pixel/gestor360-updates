@@ -1,13 +1,13 @@
 {
-    "version": "1.1.274",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.274/gestor360-1.1.274.zip",
-    "checksum": "ecaa7252c15af95204e9fbea7ed034c223d06c12bc3f70246b93d189dd156fcf",
-    "notes": "Cadastro de produtos: botao 'Codigo multiplo' no bloco Pacote/Fardo - cadastre varios codigos de barras (pacotes de fornecedores diferentes) no mesmo produto, todos dando baixa no estoque COMUM da unidade, sem furo. Entrada Manual: campo 'Cod. do fornecedor' agora e por fornecedor (mostra so o codigo do fornecedor da nota; se for de outro, fica livre) e novo botao 'Nova Entrada' para comecar uma entrada do zero. Cadastro aberto pelo codigo de barras agora mostra Custo anterior, Ultima entrada e Ultima venda (antes so aparecia abrindo pelo nome).",
+    "version": "1.1.275",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.275/gestor360-1.1.275.zip",
+    "checksum": "857c8f7ad9e2a923f2acbd2f4eb4fdd23d0d397dca5e28aea1aa099e75daec86",
+    "notes": "Entrada Manual: grupo de remarcacao de preco no cadastro do produto; busca de produto mostra o codigo em destaque. Remarcacao de precos em lote (Cadastros). Casamento de NF-e por codigo do fornecedor. Nova Entrada salva rascunho. Vl. compra liquido.",
     "history": [
         {
-            "version": "1.1.274",
-            "notes": "Cadastro de produtos: botao 'Codigo multiplo' no bloco Pacote/Fardo - cadastre varios codigos de barras (pacotes de fornecedores diferentes) no mesmo produto, todos dando baixa no estoque COMUM da unidade, sem furo. Entrada Manual: campo 'Cod. do fornecedor' agora e por fornecedor (mostra so o codigo do fornecedor da nota; se for de outro, fica livre) e novo botao 'Nova Entrada' para comecar uma entrada do zero. Cadastro aberto pelo codigo de barras agora mostra Custo anterior, Ultima entrada e Ultima venda (antes so aparecia abrindo pelo nome).",
-            "date": "2026-12-28 10:19:12"
+            "version": "1.1.275",
+            "notes": "Entrada Manual: grupo de remarcacao de preco no cadastro do produto; busca de produto mostra o codigo em destaque. Remarcacao de precos em lote (Cadastros). Casamento de NF-e por codigo do fornecedor. Nova Entrada salva rascunho. Vl. compra liquido.",
+            "date": "2026-12-29 18:07:02"
         },
         {
             "version": "1.1.273",
@@ -405,5 +405,5 @@
             "date": "2026-10-04 17:50:56"
         }
     ],
-    "date": "2026-12-28 10:19:12"
+    "date": "2026-12-29 18:07:02"
 }
