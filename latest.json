@@ -1,9 +1,14 @@
 {
-    "version": "1.1.275",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.275/gestor360-1.1.275.zip",
-    "checksum": "857c8f7ad9e2a923f2acbd2f4eb4fdd23d0d397dca5e28aea1aa099e75daec86",
-    "notes": "Entrada Manual: grupo de remarcacao de preco no cadastro do produto; busca de produto mostra o codigo em destaque. Remarcacao de precos em lote (Cadastros). Casamento de NF-e por codigo do fornecedor. Nova Entrada salva rascunho. Vl. compra liquido.",
+    "version": "1.1.276",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.276/gestor360-1.1.276.zip",
+    "checksum": "c98a9124f385e749c5e9b5fb3eb40f38633ca412ca1297e1a65ebc2a41f423d0",
+    "notes": "Entrada Manual: codigos de barras multiplos do pacote (mesma embalagem, varios EANs) no card Produto Pacote, carregando e gravando os existentes; Atualizar Caixas passa a CRIAR o produto novo sem estoque e enviar aos caixas (estoque so no Finalizar), avisando quando falta NCM/Grupo. Cadastro: removido o campo de descricao fantasma nos codigos multiplos do pacote (era descartado ao salvar). Busca de produto mostra o codigo em destaque.",
     "history": [
+        {
+            "version": "1.1.276",
+            "notes": "Entrada Manual: codigos de barras multiplos do pacote (mesma embalagem, varios EANs) no card Produto Pacote, carregando e gravando os existentes; Atualizar Caixas passa a CRIAR o produto novo sem estoque e enviar aos caixas (estoque so no Finalizar), avisando quando falta NCM/Grupo. Cadastro: removido o campo de descricao fantasma nos codigos multiplos do pacote (era descartado ao salvar). Busca de produto mostra o codigo em destaque.",
+            "date": "2026-12-29 19:20:32"
+        },
         {
             "version": "1.1.275",
             "notes": "Entrada Manual: grupo de remarcacao de preco no cadastro do produto; busca de produto mostra o codigo em destaque. Remarcacao de precos em lote (Cadastros). Casamento de NF-e por codigo do fornecedor. Nova Entrada salva rascunho. Vl. compra liquido.",
@@ -398,12 +403,7 @@
             "version": "1.1.196",
             "notes": "Relatorio de Vendas: nova busca por produto (encontra as notas que contem um produto) e intervalo de datas. Fluxo de Caixa Gerencial reformulado pelo plano de contas, com niveis (N1/N2/N3) e opcao de expandir/recolher; nova tela de Metas para definir metas e acompanhar realizado x meta. Cartao de credito: plano de contas na nova compra, busca do local e exibicao dos encargos/rotativo da fatura. Contas a Pagar: clicar no dia reabre o calendario. PDV: aviso de mensagens no caixa e impressao de orcamento direto na impressora. Impressao: cupom com muitos itens nao corta mais. Recuperacao de XMLs de NFC-e mais robusta.",
             "date": "2026-10-06 21:00:03"
-        },
-        {
-            "version": "1.1.195",
-            "notes": "Estoque consistente entre terminais: ao DEFINIR um estoque (ajuste no PDV, cadastro de produtos, coluna estoque da entrada NF-e e entrada manual) o valor passa a valer igual em todas as maquinas; terminal recem-pareado nao nasce mais com saldo errado/negativo. Tambem: NFC-e com fallback de envio quando o SSL falha; impressao de cupom (GDI) nao corta cupom longo; Relatorio de Vendas com filtro por produto; Supervisor pode liberar a Atualizacao do terminal.",
-            "date": "2026-10-04 17:50:56"
         }
     ],
-    "date": "2026-12-29 18:07:02"
+    "date": "2026-12-29 19:20:32"
 }
