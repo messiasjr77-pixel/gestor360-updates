@@ -1,9 +1,14 @@
 {
-    "version": "1.1.277",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.277/gestor360-1.1.277.zip",
-    "checksum": "2c257b0e9837cb1b20a930daa6c1aa3d251e2c00113ba0337789e786242c9f75",
-    "notes": "Roteamento de NF-e entre empresas: notas de fornecedores emitidas para uma empresa mas cuja mercadoria e de outra sao entregues na 'Notas a cadastrar' da empresa certa (config por app_config nfe_inbox_rota_cnpjs/nfe_inbox_rota_dir/nfe_inbox_intake_dir), com script de backfill. PDV Orcamento: busca de produto igual a do Consultar Produto (F2) - mais resultados, codigo/estoque/preco e ciente de embalagem; corrige o Copiar p/ WhatsApp (orcFmtQtd). PDV Buscar Vendas: pesquisa tambem pelo nome do produto vendido. Entrada Manual v2: buscar produto pelo codigo do fornecedor com Enter.",
+    "version": "1.1.278",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.278/gestor360-1.1.278.zip",
+    "checksum": "ef09d3687a95802abd71a5736df412f2337374ddd1f900ad00deac8f28851396",
+    "notes": "Cartao de credito: cartao adicional passa a somar na fatura do cartao principal. Cadastro de Produtos: botao 'Duplicar cadastro' cria um produto novo com os mesmos dados e os codigos em branco, para cadastrar itens parecidos sem redigitar. Correcao na captacao automatica de NF-e (Ciencia da operacao).",
     "history": [
+        {
+            "version": "1.1.278",
+            "notes": "Cartao de credito: cartao adicional passa a somar na fatura do cartao principal. Cadastro de Produtos: botao 'Duplicar cadastro' cria um produto novo com os mesmos dados e os codigos em branco, para cadastrar itens parecidos sem redigitar. Correcao na captacao automatica de NF-e (Ciencia da operacao).",
+            "date": "2026-12-30 19:23:02"
+        },
         {
             "version": "1.1.277",
             "notes": "Roteamento de NF-e entre empresas: notas de fornecedores emitidas para uma empresa mas cuja mercadoria e de outra sao entregues na 'Notas a cadastrar' da empresa certa (config por app_config nfe_inbox_rota_cnpjs/nfe_inbox_rota_dir/nfe_inbox_intake_dir), com script de backfill. PDV Orcamento: busca de produto igual a do Consultar Produto (F2) - mais resultados, codigo/estoque/preco e ciente de embalagem; corrige o Copiar p/ WhatsApp (orcFmtQtd). PDV Buscar Vendas: pesquisa tambem pelo nome do produto vendido. Entrada Manual v2: buscar produto pelo codigo do fornecedor com Enter.",
@@ -398,12 +403,7 @@
             "version": "1.1.198",
             "notes": "Integração externa liberada para cadastro de produtos. Monitoramento de integridade ativo: alterações não autorizadas no banco são detectadas e revertidas.",
             "date": "2026-10-08 19:15:54"
-        },
-        {
-            "version": "1.1.197",
-            "notes": "Recebimento de Crediario: os menus Contas a Receber e Recebimentos foram unidos em uma so tela, com abas (A receber / Recebidos) e busca por cliente. Contas a Pagar: registra e mostra quem lancou cada conta, e gera o codigo de barras do boleto para ler no app do banco pela camera. Fornecedores: apelido do fornecedor e melhorias na conciliacao bancaria.",
-            "date": "2026-10-08 17:39:57"
         }
     ],
-    "date": "2026-12-30 17:24:14"
+    "date": "2026-12-30 19:23:02"
 }
