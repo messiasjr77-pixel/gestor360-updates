@@ -1,9 +1,14 @@
 {
-    "version": "1.1.276",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.276/gestor360-1.1.276.zip",
-    "checksum": "c98a9124f385e749c5e9b5fb3eb40f38633ca412ca1297e1a65ebc2a41f423d0",
-    "notes": "Entrada Manual: codigos de barras multiplos do pacote (mesma embalagem, varios EANs) no card Produto Pacote, carregando e gravando os existentes; Atualizar Caixas passa a CRIAR o produto novo sem estoque e enviar aos caixas (estoque so no Finalizar), avisando quando falta NCM/Grupo. Cadastro: removido o campo de descricao fantasma nos codigos multiplos do pacote (era descartado ao salvar). Busca de produto mostra o codigo em destaque.",
+    "version": "1.1.277",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.277/gestor360-1.1.277.zip",
+    "checksum": "2c257b0e9837cb1b20a930daa6c1aa3d251e2c00113ba0337789e786242c9f75",
+    "notes": "Roteamento de NF-e entre empresas: notas de fornecedores emitidas para uma empresa mas cuja mercadoria e de outra sao entregues na 'Notas a cadastrar' da empresa certa (config por app_config nfe_inbox_rota_cnpjs/nfe_inbox_rota_dir/nfe_inbox_intake_dir), com script de backfill. PDV Orcamento: busca de produto igual a do Consultar Produto (F2) - mais resultados, codigo/estoque/preco e ciente de embalagem; corrige o Copiar p/ WhatsApp (orcFmtQtd). PDV Buscar Vendas: pesquisa tambem pelo nome do produto vendido. Entrada Manual v2: buscar produto pelo codigo do fornecedor com Enter.",
     "history": [
+        {
+            "version": "1.1.277",
+            "notes": "Roteamento de NF-e entre empresas: notas de fornecedores emitidas para uma empresa mas cuja mercadoria e de outra sao entregues na 'Notas a cadastrar' da empresa certa (config por app_config nfe_inbox_rota_cnpjs/nfe_inbox_rota_dir/nfe_inbox_intake_dir), com script de backfill. PDV Orcamento: busca de produto igual a do Consultar Produto (F2) - mais resultados, codigo/estoque/preco e ciente de embalagem; corrige o Copiar p/ WhatsApp (orcFmtQtd). PDV Buscar Vendas: pesquisa tambem pelo nome do produto vendido. Entrada Manual v2: buscar produto pelo codigo do fornecedor com Enter.",
+            "date": "2026-12-30 17:24:14"
+        },
         {
             "version": "1.1.276",
             "notes": "Entrada Manual: codigos de barras multiplos do pacote (mesma embalagem, varios EANs) no card Produto Pacote, carregando e gravando os existentes; Atualizar Caixas passa a CRIAR o produto novo sem estoque e enviar aos caixas (estoque so no Finalizar), avisando quando falta NCM/Grupo. Cadastro: removido o campo de descricao fantasma nos codigos multiplos do pacote (era descartado ao salvar). Busca de produto mostra o codigo em destaque.",
@@ -398,12 +403,7 @@
             "version": "1.1.197",
             "notes": "Recebimento de Crediario: os menus Contas a Receber e Recebimentos foram unidos em uma so tela, com abas (A receber / Recebidos) e busca por cliente. Contas a Pagar: registra e mostra quem lancou cada conta, e gera o codigo de barras do boleto para ler no app do banco pela camera. Fornecedores: apelido do fornecedor e melhorias na conciliacao bancaria.",
             "date": "2026-10-08 17:39:57"
-        },
-        {
-            "version": "1.1.196",
-            "notes": "Relatorio de Vendas: nova busca por produto (encontra as notas que contem um produto) e intervalo de datas. Fluxo de Caixa Gerencial reformulado pelo plano de contas, com niveis (N1/N2/N3) e opcao de expandir/recolher; nova tela de Metas para definir metas e acompanhar realizado x meta. Cartao de credito: plano de contas na nova compra, busca do local e exibicao dos encargos/rotativo da fatura. Contas a Pagar: clicar no dia reabre o calendario. PDV: aviso de mensagens no caixa e impressao de orcamento direto na impressora. Impressao: cupom com muitos itens nao corta mais. Recuperacao de XMLs de NFC-e mais robusta.",
-            "date": "2026-10-06 21:00:03"
         }
     ],
-    "date": "2026-12-29 19:20:32"
+    "date": "2026-12-30 17:24:14"
 }
