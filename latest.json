@@ -1,9 +1,14 @@
 {
-    "version": "1.1.281",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.281/gestor360-1.1.281.zip",
-    "checksum": "1f8ea5c1ed476ed17dacb09570f8e0fa2ba59998c2228f6dc1cff8e9d6784345",
-    "notes": "App mobile de estoque: agora da para por a imagem do produto direto pelo celular - tirar foto ou escolher da galeria. A foto e compactada automaticamente antes de enviar.",
+    "version": "1.1.282",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.282/gestor360-1.1.282.zip",
+    "checksum": "d40c1e4c3d567654b5ba3aa63c49cd385593948896a83eb56e053ec23230e228",
+    "notes": "Entrada Manual: novas colunas Custo anterior e Margem anterior (mostram como estava o produto antes desta entrada); a Margem agora acompanha o custo novo e fica igual entre a lista e o editor; ao editar/salvar uma linha, o preco de venda e aplicado automaticamente a todas as linhas do mesmo produto (ex.: pesagens da mesma mortadela), recalculando a margem de cada uma; correcao do rascunho automatico que apagava o custo/margem anterior. App mobile de estoque: agora da para ALTERAR O PRECO DE VENDA do produto direto pelo celular (toque em Venda) - recalcula a margem, avisa se ficar abaixo do custo e registra em Produtos Alterados.",
     "history": [
+        {
+            "version": "1.1.282",
+            "notes": "Entrada Manual: novas colunas Custo anterior e Margem anterior (mostram como estava o produto antes desta entrada); a Margem agora acompanha o custo novo e fica igual entre a lista e o editor; ao editar/salvar uma linha, o preco de venda e aplicado automaticamente a todas as linhas do mesmo produto (ex.: pesagens da mesma mortadela), recalculando a margem de cada uma; correcao do rascunho automatico que apagava o custo/margem anterior. App mobile de estoque: agora da para ALTERAR O PRECO DE VENDA do produto direto pelo celular (toque em Venda) - recalcula a margem, avisa se ficar abaixo do custo e registra em Produtos Alterados.",
+            "date": "2026-12-31 20:07:43"
+        },
         {
             "version": "1.1.281",
             "notes": "App mobile de estoque: agora da para por a imagem do produto direto pelo celular - tirar foto ou escolher da galeria. A foto e compactada automaticamente antes de enviar.",
@@ -398,12 +403,7 @@
             "version": "1.1.202",
             "notes": "PDV unificado e mais rapido; consulta F2 com impressao fiscal e Argox; calculadora compartilhada com historico e retomada da conta; mensagens recebidas com sino e recuperacao apos reconexao; leitura de codigo de barras na pagina de etiquetas.",
             "date": "2026-10-13 15:28:33"
-        },
-        {
-            "version": "1.1.201",
-            "notes": "Sincronizacao de contas a pagar: a baixa (pagamento) de uma conta lancada em um terminal passa a ser replicada corretamente para os demais terminais, evitando diferenca de valores de contas a pagar entre as maquinas.",
-            "date": "2026-10-13 13:38:29"
         }
     ],
-    "date": "2026-12-31 12:55:24"
+    "date": "2026-12-31 20:07:43"
 }
