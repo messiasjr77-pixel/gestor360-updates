@@ -1,9 +1,14 @@
 {
-    "version": "1.1.278",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.278/gestor360-1.1.278.zip",
-    "checksum": "ef09d3687a95802abd71a5736df412f2337374ddd1f900ad00deac8f28851396",
-    "notes": "Cartao de credito: cartao adicional passa a somar na fatura do cartao principal. Cadastro de Produtos: botao 'Duplicar cadastro' cria um produto novo com os mesmos dados e os codigos em branco, para cadastrar itens parecidos sem redigitar. Correcao na captacao automatica de NF-e (Ciencia da operacao).",
+    "version": "1.1.279",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.279/gestor360-1.1.279.zip",
+    "checksum": "cad292e9211745d3aa2c5a47aebb59587b5a51f4d332a33c4a26e319f1a71eb8",
+    "notes": "Cadastro de Produtos: agora da para anexar uma IMAGEM ao produto para identificacao - aparece na tela de cadastro e no app mobile de estoque (por enquanto nao na tela de venda); a imagem e reduzida automaticamente (max 15 MB por arquivo) e sincronizada para todos os terminais. Linha 'Ultima entrada' passa a mostrar tambem a quantidade que entrou. Remarcacao de precos em lote: nao reenvia produtos que ja estao no preco novo (evita sync desnecessario). Notas a cadastrar (aba Ja cadastradas): mostra a data do cadastro. Correcao no 'Duplicar cadastro': digitar ou escanear o novo codigo nao zera mais o formulario.",
     "history": [
+        {
+            "version": "1.1.279",
+            "notes": "Cadastro de Produtos: agora da para anexar uma IMAGEM ao produto para identificacao - aparece na tela de cadastro e no app mobile de estoque (por enquanto nao na tela de venda); a imagem e reduzida automaticamente (max 15 MB por arquivo) e sincronizada para todos os terminais. Linha 'Ultima entrada' passa a mostrar tambem a quantidade que entrou. Remarcacao de precos em lote: nao reenvia produtos que ja estao no preco novo (evita sync desnecessario). Notas a cadastrar (aba Ja cadastradas): mostra a data do cadastro. Correcao no 'Duplicar cadastro': digitar ou escanear o novo codigo nao zera mais o formulario.",
+            "date": "2026-12-30 21:26:46"
+        },
         {
             "version": "1.1.278",
             "notes": "Cartao de credito: cartao adicional passa a somar na fatura do cartao principal. Cadastro de Produtos: botao 'Duplicar cadastro' cria um produto novo com os mesmos dados e os codigos em branco, para cadastrar itens parecidos sem redigitar. Correcao na captacao automatica de NF-e (Ciencia da operacao).",
@@ -398,12 +403,7 @@
             "version": "1.1.199",
             "notes": "Pequenos ajustes no menu Relatórios e melhorias internas de desempenho.",
             "date": "2026-10-08 22:06:25"
-        },
-        {
-            "version": "1.1.198",
-            "notes": "Integração externa liberada para cadastro de produtos. Monitoramento de integridade ativo: alterações não autorizadas no banco são detectadas e revertidas.",
-            "date": "2026-10-08 19:15:54"
         }
     ],
-    "date": "2026-12-30 19:23:02"
+    "date": "2026-12-30 21:26:46"
 }
