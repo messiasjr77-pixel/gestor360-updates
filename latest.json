@@ -1,9 +1,14 @@
 {
-    "version": "1.1.282",
-    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.282/gestor360-1.1.282.zip",
-    "checksum": "d40c1e4c3d567654b5ba3aa63c49cd385593948896a83eb56e053ec23230e228",
-    "notes": "Entrada Manual: novas colunas Custo anterior e Margem anterior (mostram como estava o produto antes desta entrada); a Margem agora acompanha o custo novo e fica igual entre a lista e o editor; ao editar/salvar uma linha, o preco de venda e aplicado automaticamente a todas as linhas do mesmo produto (ex.: pesagens da mesma mortadela), recalculando a margem de cada uma; correcao do rascunho automatico que apagava o custo/margem anterior. App mobile de estoque: agora da para ALTERAR O PRECO DE VENDA do produto direto pelo celular (toque em Venda) - recalcula a margem, avisa se ficar abaixo do custo e registra em Produtos Alterados.",
+    "version": "1.1.283",
+    "url": "https://github.com/messiasjr77-pixel/gestor360-updates/releases/download/v1.1.283/gestor360-1.1.283.zip",
+    "checksum": "03cc7746e781a8983aef1079c9da6ea85c9546f26ea973a6989f1094e4193208",
+    "notes": "PDV: a barra de busca de produto agora encontra o item com as palavras em qualquer ordem (ex.: tramontina martelo acha MARTELO UNHA TRAMONTINA), igual a Consulta de Preco (F2). Vale no computador e no celular.",
     "history": [
+        {
+            "version": "1.1.283",
+            "notes": "PDV: a barra de busca de produto agora encontra o item com as palavras em qualquer ordem (ex.: tramontina martelo acha MARTELO UNHA TRAMONTINA), igual a Consulta de Preco (F2). Vale no computador e no celular.",
+            "date": "2027-01-01 17:00:55"
+        },
         {
             "version": "1.1.282",
             "notes": "Entrada Manual: novas colunas Custo anterior e Margem anterior (mostram como estava o produto antes desta entrada); a Margem agora acompanha o custo novo e fica igual entre a lista e o editor; ao editar/salvar uma linha, o preco de venda e aplicado automaticamente a todas as linhas do mesmo produto (ex.: pesagens da mesma mortadela), recalculando a margem de cada uma; correcao do rascunho automatico que apagava o custo/margem anterior. App mobile de estoque: agora da para ALTERAR O PRECO DE VENDA do produto direto pelo celular (toque em Venda) - recalcula a margem, avisa se ficar abaixo do custo e registra em Produtos Alterados.",
@@ -398,12 +403,7 @@
             "version": "1.1.203",
             "notes": "Integração externa — cadastro de produtos: corrigido o erro que recusava o campo de unidade (KG, LT, CX…). O cadastro de produto novo já funciona normalmente.",
             "date": "2026-10-13 21:52:41"
-        },
-        {
-            "version": "1.1.202",
-            "notes": "PDV unificado e mais rapido; consulta F2 com impressao fiscal e Argox; calculadora compartilhada com historico e retomada da conta; mensagens recebidas com sino e recuperacao apos reconexao; leitura de codigo de barras na pagina de etiquetas.",
-            "date": "2026-10-13 15:28:33"
         }
     ],
-    "date": "2026-12-31 20:07:43"
+    "date": "2027-01-01 17:00:55"
 }
